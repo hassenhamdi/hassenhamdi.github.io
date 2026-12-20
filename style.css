@@ -67,7 +67,7 @@ nav a[aria-current]::after{content:"";position:absolute;bottom:-1px;left:0;right
 .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
 .section-head h2,.contact h2{font-size:clamp(47px,5.6vw,90px);margin-top:5px}
 .section h2 i{color:#415641}
-.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .project{position:relative;min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);background:#faf5e8;box-shadow:0 5px 12px #3f482b11;transition:border-color .22s,box-shadow .22s}
 .project:hover,.project:focus-within{border-color:#7f8e6a;box-shadow:0 12px 22px #3f482b19}
 .project-art,.note-art{display:block;overflow:hidden;background:var(--deep)}
@@ -172,7 +172,13 @@ dd{font-size:14px}
 
 /* Keep private product notes visually distinct from linked public projects. */
 .private-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);align-items:center;gap:1.25rem 2rem;margin-block:2.2rem 0;padding:clamp(1.2rem,3vw,2rem);border:1px solid #a8ad93;border-inline-start:.25rem solid #687653;background:#e5e9d9;color:#172219;border-radius:.25rem}
-.private-project h3{font-size:clamp(1.7rem,3vw,2.65rem);line-height:1.1;margin:.3rem 0 0;overflow-wrap:anywhere}
+.private-project h2{font-size:clamp(1.7rem,3vw,2.65rem);line-height:1.1;margin:.3rem 0 0;overflow-wrap:anywhere}
 .private-project .overline{color:#43523d;margin:0}
 .private-project p:last-child{margin:0;max-width:55ch}
 @media(max-width:42rem){.private-project{grid-template-columns:1fr;gap:.75rem}}
+
+#neurawaves{scroll-margin-top:6rem}
+.private-copy{display:grid;gap:.7rem}
+.private-copy p{margin:0;max-width:60ch}
+.private-capabilities{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.private-capabilities li{border:1px solid #a8ad93;border-radius:2px;padding:.28rem .5rem;font-size:.85rem;line-height:1.35}
