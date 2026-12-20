@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#111a15">
+<meta name="description" content="A practical test plan for a voice interface that transcribes, thinks, and speaks.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Measure the first sound · Signal Studies">
+<meta property="og:description" content="A practical test plan for a voice interface that transcribes, thinks, and speaks.">
+<meta property="og:url" content="https://hassenhamdi.github.io/journal/first-sound/">
+<title>Measure the first sound · Signal Studies</title>
+<link rel="canonical" href="https://hassenhamdi.github.io/journal/first-sound/">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<script defer src="../../motion.js"></script>
+</head>
+<body class="journal">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="shell">
+<a class="brand" href="../../"><img src="../../assets/mark.svg" alt="" width="30" height="30"><span>Signal Studies<small>HASSEN HAMDI</small></span></a>
+<nav aria-label="Main navigation"><a href="../../">Home</a><a href="../../work/">Work</a><a href="../../journal/" aria-current="location">Journal</a><a href="../../about/">About</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<article class="article">
+<header class="article-head"><div class="read-width"><a class="inline" href="../../journal/">← Journal</a><p class="overline"><span>NOTE 02</span> · Real-time speech · 3 min read</p><h1>Measure the first sound<span>.</span></h1><p>A practical test plan for a voice interface that transcribes, thinks, and speaks.</p><div class="byline">Hassen Hamdi · Field notes</div></div></header>
+<figure class="article-art"><img src="../../assets/latency.svg" alt="" width="600" height="330"><figcaption>The listening experience starts at the speaker, not at the first token.</figcaption></figure>
+<div class="prose read-width">
+<p>A voice interface can return its first token quickly and still feel slow. The listener is waiting for sound, not text. In a system that transcribes speech, asks a language model for a reply, and reads that reply aloud, the wait might be anywhere along the chain.</p>
+<h2>Pick one timestamp the listener would recognize</h2>
+<p>I’d start the clock at the end of the speaker’s last word and stop it when the first meaningful piece of the reply plays on the client. A ready sound or half a syllable shouldn’t count. Keep the stage measurements, but the end-to-first-audio number is the one that describes the pause.</p>
+<aside class="callout"><b>Keep the endpointing delay in the total.</b> Starting the timer only after the system decides the person stopped talking hides part of the wait.</aside>
+<h2>Measure the handoffs</h2>
+<p>I’d record when the system marks the turn complete, when it has usable text from the recognizer, when the language model has produced enough to start speaking, and when the first audio arrives at the client. Some stages overlap; don’t add their standalone times as if they ran one after the other. If the client and server use separate clocks, measure the full wait from the client and keep server spans on the server clock.</p>
+<h2>Make the tradeoff audible</h2>
+<p>Use short questions, turns with a deliberate pause mid-sentence, and longer turns. Run the same set on the target device with a cold start and after warm-up. Compare the median and the slowest turns, and listen for clipped speech, missed words, and answers that begin before the user is done. Faster playback is not an improvement if it interrupts more people.</p>
+<div class="test-plan"><p class="overline">A test plan you can reuse</p>
+<dl><div><dt>Short question</dt><dd>Time to first audible reply; note any false start.</dd></div>
+<div><dt>Mid-turn pause</dt><dd>Time to reply and whether the system spoke over you.</dd></div>
+<div><dt>Long turn</dt><dd>Time to reply and whether the end of the sentence was lost.</dd></div></dl>
+<p>Use one client clock: <code>reply_audio_ms − speech_end_ms</code> gives the audible delay. Record cold and warm runs separately. Keep the same audio inputs for comparisons.</p><a class="inline" href="../../journal/first-sound/run-sheet.csv" download>Download the blank run sheet (CSV) <span aria-hidden="true">↓</span></a></div>
+<p>Start with the slowest handoff the trace reveals. A smaller model is one option. A shorter synthesis buffer or a better rule for when the user is finished may matter more.</p>
+</div>
+<aside class="read-width next"><p class="overline">Also in the journal</p><a href="../../journal/bounded-choices/">Let the game own the rules <span aria-hidden="true">↗</span></a></aside></article>
+</main>
+<footer class="footer"><div class="shell"><span><b>Signal Studies</b><small>Hassen Hamdi · Tunisia</small></span><div><a href="https://github.com/hassenhamdi">GitHub ↗</a><a href="https://www.linkedin.com/in/hassenhamdi">LinkedIn ↗</a></div></div></footer>
+</body>
+</html>

@@ -2,66 +2,63 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f2e9">
-<meta name="description" content="Hassen Hamdi’s engineering field notes from Tunisia: retrieval agents, small decision models, and learned image compression.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#111a15">
+<meta name="description" content="Hassen Hamdi’s portfolio and engineering journal: small decision models, speech latency, and AI on everyday hardware.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hassen Hamdi · Signal Studies">
+<meta property="og:description" content="Hassen Hamdi’s portfolio and engineering journal: small decision models, speech latency, and AI on everyday hardware.">
+<meta property="og:url" content="https://hassenhamdi.github.io/">
 <title>Hassen Hamdi · Signal Studies</title>
 <link rel="canonical" href="https://hassenhamdi.github.io/">
 <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
-<script defer src="./plate.js"></script>
+<script defer src="./motion.js"></script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="mast"><div class="shell mast-inner">
-<a class="wordmark" href="#hero" aria-label="Signal Studies, back to top"><img src="./assets/mark.svg" alt="" width="32" height="32"><span>Signal Studies</span></a>
-<nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<header class="mast"><div class="shell">
+<a class="brand" href="./"><img src="./assets/mark.svg" alt="" width="30" height="30"><span>Signal Studies<small>HASSEN HAMDI</small></span></a>
+<nav aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="./work/">Work</a><a href="./journal/">Journal</a><a href="./about/">About</a></nav>
 </div></header>
-<main id="main">
-<section class="shell hero" id="hero" aria-labelledby="name">
-<div class="hero-copy"><p class="eyebrow location"><span class="signal-dot" aria-hidden="true"></span> Independent AI engineering · Tunisia</p>
-<h1 id="name">Hassen<br><i>Hamdi<span>.</span></i></h1>
-<p class="lede">When should an agent search again? How much can a small model decide? I build experiments to find out.</p>
-<a class="action" href="#projects">Explore the work <span aria-hidden="true">↓</span></a>
+<main id="main" tabindex="-1">
+<section class="hero" id="hero"><div class="shell hero-grid">
+<div class="hero-copy"><p class="overline"><b class="beacon" aria-hidden="true"></b> INDEPENDENT AI ENGINEERING · TUNISIA</p>
+<h1>Hassen <i>Hamdi<span>.</span></i></h1>
+<p class="hero-lede">Small models. Measurable decisions.</p>
+<p class="hero-sub">I build small AI systems you can test: from a model that picks an UNO move to speech experiments for everyday hardware.</p>
+<div class="hero-links"><a class="pill" href="https://youtu.be/V2z4qdVKEok">Watch the UNO demo <span aria-hidden="true">↗</span></a><a class="inline" href="./work/">Explore the work <span aria-hidden="true">→</span></a></div>
 </div>
-<figure class="plate" aria-labelledby="plate-title">
-<div class="plate-rail"><span class="eyebrow"><span class="mini-rule"></span> Signal atlas</span><span class="eyebrow">Plate <span id="plate-number">01</span> / 03</span></div>
-<img id="plate-art" src="./assets/ridge.svg" alt="A wireframe of a tall, winding ridge." width="540" height="374">
-<div class="plate-foot"><figcaption><span class="eyebrow">Surface study</span><strong id="plate-title">Fold</strong></figcaption>
-<div class="plate-control" role="group" aria-label="Select a surface study" hidden>
-<button aria-label="Show Fold" aria-pressed="true" data-study="0">01</button>
-<button aria-label="Show Echo" aria-pressed="false" data-study="1">02</button>
-<button aria-label="Show Pair" aria-pressed="false" data-study="2">03</button>
-</div></div>
-</figure>
-</section>
-<section class="work shell ruled" id="projects" aria-labelledby="work-title">
-<div class="section-head"><div><p class="eyebrow"><span class="section-number">01</span> The work</p>
-<h2 id="work-title">Selected studies<span>.</span></h2></div><p class="section-note">Three projects, with the code and the questions behind them.</p></div>
-<article class="entry"><span class="index" aria-hidden="true">01<span> / 03</span></span>
-<div class="entry-title"><p class="eyebrow">Retrieval systems</p><h3><a href="https://github.com/hassenhamdi/HyDRA">HyDRA<span aria-hidden="true"> ↗</span></a></h3></div>
-<div class="entry-copy"><p>What if the first search misses? HyDRA splits a question into smaller tasks and lets its agents look for more evidence before they answer.</p><span class="tagline">Python &nbsp; / &nbsp; Hybrid search</span></div></article>
-<article class="entry"><span class="index" aria-hidden="true">02<span> / 03</span></span>
-<div class="entry-title"><p class="eyebrow">Decision models</p><h3><a href="https://github.com/hassenhamdi/uno-s1-duel">UNO S1 Duel<span aria-hidden="true"> ↗</span></a></h3></div>
-<div class="entry-copy"><p>Give a small model a hand of cards, not a chat box. Here it chooses among legal UNO moves and plays against a random player or a hand-written strategy.</p><span class="tagline">RLCard &nbsp; / &nbsp; Browser table</span></div></article>
-<article class="entry"><span class="index" aria-hidden="true">03<span> / 03</span></span>
-<div class="entry-title"><p class="eyebrow">Image compression</p><h3><a href="https://github.com/hassenhamdi/callic">CALLIC<span aria-hidden="true"> ↗</span></a></h3></div>
-<div class="entry-copy"><p>Can a compressor adapt to one image at a time? This unofficial PyTorch reproduction revisits a learned lossless compression method, with tests and a runnable notebook.</p><span class="tagline">PyTorch &nbsp; / &nbsp; Paper reproduction</span></div></article>
-<div class="work-bottom"><span class="eyebrow">End of selection</span><a class="textlink" href="https://github.com/hassenhamdi?tab=repositories">Browse all repositories <span aria-hidden="true">↗</span></a></div>
-</section>
-<section class="about ruled" id="about" aria-labelledby="about-title"><div class="shell about-grid">
-<div><p class="eyebrow"><span class="section-number">02</span> The engineer</p><h2 id="about-title">Behind the<br><i>experiments.</i></h2></div>
-<div class="about-copy"><p class="about-intro">I’m a computer science graduate from ISI Ariana in Tunisia. I’m interested in speech and language models that people can actually run on the hardware they have.</p>
-<dl class="facts">
+<figure class="atlas" data-tilt><img src="./assets/atlas.svg" alt="Gold and green filaments wind into a three-lobed loop against a dark instrument grid." width="700" height="510" fetchpriority="high"><i aria-hidden="true"></i><figcaption><b>FIG. 01 / PHASE PORTRAIT</b><span>Procedural illustration</span></figcaption></figure>
+</div><div class="shell hero-foot"><span>FIELD NOTES ON AI SYSTEMS</span><a href="#projects">Scroll to studies <span aria-hidden="true">↓</span></a><span>VOL. 02</span></div></section>
+<section class="shell section" id="projects"><div class="section-head"><div><p class="overline"><span>01 /</span> Projects</p><h2>Selected <i>work.</i></h2></div><a class="inline" href="./work/">Project index <span aria-hidden="true">↗</span></a></div>
+<div class="project-grid"><article class="project">
+<div class="project-art"><img src="./assets/choices.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="project-text"><p class="overline"><span>01 /</span> Decisions</p><h3>UNO S1 Duel</h3><p class="question">Can a small model make a good move without writing a reply?</p><p>A playable UNO experiment: the game engine enforces legal moves, while a 0.8B model ranks its choices. I built the harness to compare it with random and hand-written players.</p><div class="project-links"><a href="https://github.com/hassenhamdi/uno-s1-duel" aria-label="UNO S1 Duel source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="./journal/bounded-choices/">Read the UNO field note <span aria-hidden="true">→</span></a></div></div>
+</article><article class="project">
+<div class="project-art"><img src="./assets/matrix.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="project-text"><p class="overline"><span>02 /</span> Compression</p><h3>CALLIC</h3><p class="question">What if the compressor adapts to each image?</p><p>I reproduced the paper’s approach in PyTorch. This unofficial implementation includes a notebook, correctness checks, and an evaluation workflow.</p><div class="project-links"><a href="https://github.com/hassenhamdi/callic" aria-label="CALLIC source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a></div></div>
+</article><article class="project">
+<div class="project-art"><img src="./assets/nodes.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="project-text"><p class="overline"><span>03 /</span> Orchestration</p><h3>SubSkills</h3><p class="question">Find only the tools a task needs.</p><p>A Gemini CLI extension that separates skill discovery from execution and caches the mapping, so the full catalog needn’t live in the main prompt.</p><div class="project-links"><a href="https://github.com/hassenhamdi/subskills" aria-label="SubSkills source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a></div></div>
+</article></div></section>
+<section class="journal-band" id="journal"><div class="shell section"><div class="section-head"><div><p class="overline"><span>02 /</span> Personal blog</p><h2>Field <i>notes.</i></h2></div><a class="inline" href="./journal/">Journal archive <span aria-hidden="true">↗</span></a></div>
+<div class="notes"><article class="note">
+<div class="note-art"><img src="./assets/choices.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="note-copy"><p class="overline"><span>NOTE 01</span> · Small models · 4 min read</p><h3><a href="./journal/bounded-choices/">Let the game own the rules <span aria-hidden="true">↗</span></a></h3><p>What a UNO experiment taught me about where to put the model, and how to tell if it helped.</p></div>
+</article><article class="note">
+<div class="note-art"><img src="./assets/latency.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="note-copy"><p class="overline"><span>NOTE 02</span> · Real-time speech · 3 min read</p><h3><a href="./journal/first-sound/">Measure the first sound <span aria-hidden="true">↗</span></a></h3><p>A practical test plan for a voice interface that transcribes, thinks, and speaks.</p></div>
+</article></div></div></section>
+<section class="shell section about-summary" id="about"><div class="section-head"><div><p class="overline"><span>03 /</span> About</p><h2>Behind the <i>work.</i></h2></div><a class="inline" href="./about/">More about me <span aria-hidden="true">↗</span></a></div><p class="about-intro">I’m a computer science graduate from ISI Ariana. I’m interested in what a model can do when time, memory, and compute are part of the problem.</p><dl class="facts">
 <div id="skills"><dt>Toolkit</dt><dd>Python, PyTorch, Linux</dd></div>
 <div id="leadership"><dt>Community</dt><dd>Former competitive programming lead, GDSC ISI</dd></div>
 <div id="languages"><dt>Languages</dt><dd>Arabic, English, French</dd></div>
-<div id="certifications"><dt>Training</dt><dd><a href="https://www.credly.com/badges/5f83553d-f26a-4d11-9a45-36f097a1b1ef/">AWS Certified AI Practitioner <span aria-hidden="true">↗</span></a><br><a href="https://www.datacamp.com/certificate/DS0028797106033">DataCamp data science certificate <span aria-hidden="true">↗</span></a></dd></div>
+<div id="certifications"><dt>Training</dt><dd><a href="https://www.credly.com/badges/5f83553d-f26a-4d11-9a45-36f097a1b1ef/">AWS Certified AI Practitioner</a> · <a href="https://www.datacamp.com/certificate/DS0028797106033">DataCamp data science certificate</a></dd></div>
 <div id="soft-skills"><dt>Collaboration</dt><dd>Organizing student programming workshops</dd></div>
-</dl></div></div></section>
-<section id="contact" class="contact" aria-labelledby="contact-title"><div class="shell contact-inner">
-<div><p class="eyebrow"><span class="section-number">03</span> Contact</p><h2 id="contact-title">Compare <i>notes?</i></h2><p>Especially on retrieval, efficient inference, or speech.</p></div>
-<div class="contact-links"><a href="https://www.linkedin.com/in/hassenhamdi">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/hassenhamdi">GitHub <span aria-hidden="true">↗</span></a></div></div></section>
+</dl></section><section id="contact" class="contact"><div class="shell"><div><p class="overline"><span>04 /</span> Contact</p><h2>Have a test <i>worth running?</i></h2><p>I’m interested in efficient inference, speech systems, and practical evaluations.</p></div><a class="pill light" href="https://www.linkedin.com/in/hassenhamdi">Connect on LinkedIn <span aria-hidden="true">↗</span></a></div></section>
 </main>
-<footer><div class="shell tail"><span>Hassen Hamdi · Tunisia</span><a href="#hero">Back to top <span aria-hidden="true">↑</span></a></div></footer>
-</body></html>
+<footer class="footer"><div class="shell"><span><b>Signal Studies</b><small>Hassen Hamdi · Tunisia</small></span><div><a href="https://github.com/hassenhamdi">GitHub ↗</a><a href="https://www.linkedin.com/in/hassenhamdi">LinkedIn ↗</a></div></div></footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#111a15">
+<meta name="description" content="What a UNO experiment taught me about where to put the model, and how to tell if it helped.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Let the game own the rules · Signal Studies">
+<meta property="og:description" content="What a UNO experiment taught me about where to put the model, and how to tell if it helped.">
+<meta property="og:url" content="https://hassenhamdi.github.io/journal/bounded-choices/">
+<title>Let the game own the rules · Signal Studies</title>
+<link rel="canonical" href="https://hassenhamdi.github.io/journal/bounded-choices/">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<script defer src="../../motion.js"></script>
+</head>
+<body class="journal">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="shell">
+<a class="brand" href="../../"><img src="../../assets/mark.svg" alt="" width="30" height="30"><span>Signal Studies<small>HASSEN HAMDI</small></span></a>
+<nav aria-label="Main navigation"><a href="../../">Home</a><a href="../../work/">Work</a><a href="../../journal/" aria-current="location">Journal</a><a href="../../about/">About</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<article class="article">
+<header class="article-head"><div class="read-width"><a class="inline" href="../../journal/">← Journal</a><p class="overline"><span>NOTE 01</span> · Small models · 4 min read</p><h1>Let the game own the rules<span>.</span></h1><p>What a UNO experiment taught me about where to put the model, and how to tell if it helped.</p><div class="byline">Hassen Hamdi · Field notes</div></div></header>
+<figure class="article-art"><img src="../../assets/choices.svg" alt="" width="600" height="330"><figcaption>Three choices are easier to inspect than an open-ended reply.</figcaption></figure>
+<div class="prose read-width">
+<p>A game gives a small model something a blank prompt doesn’t: an exact list of legal moves. My <a href="https://github.com/hassenhamdi/uno-s1-duel">UNO S1 Duel</a> experiment starts there. The model picks a move. The game engine decides what is legal, changes the game state, and keeps the score.</p>
+<h2>Put the rules outside the model</h2>
+<p>Say a red Skip is on the table. You can play a red five to keep the current color or match the symbol with a blue Skip and stop the other player taking the next turn. Those are consequences the game engine can describe. Asking a small model to choose between them is different from asking it to remember the entire rulebook, track the board, and write a valid move.</p>
+<p>This distinction makes failures easier to diagnose. If the engine offers an illegal card, that is a rules bug. If the model consistently picks the weaker of two legal cards, that is a decision problem. An open-ended answer can make the two look like the same mistake.</p>
+<h2>Use the opponent you actually need to beat</h2>
+<p>The public run reports 22 wins in 30 games against random play and 17 in 30 against a hand-written strategy. Those two results say different things. The random comparison shows that the setup can pick useful moves. The second is a much closer result on a small sample, not evidence that the model beats a competent opponent in general.</p>
+<aside class="callout"><b>Write down the baseline first.</b> If a short rule already makes the same good choices, the model must earn its place on quality, speed, or flexibility.</aside>
+<h2>What I’d run next</h2>
+<p>I’d replay matched starting hands, swap the player seats, and hold the legal move list fixed. Then I’d compare three selectors: a heuristic, a model that only sees card labels, and a model that sees the consequences. Sharing the starting hands makes the comparison less sensitive to an unusually good deal. Logging the choice and its alternatives shows which situations actually changed.</p>
+<p>The useful result would not be “a small model can play UNO.” It would be a sharper answer: when does an inexpensive choice model improve a decision that code can already frame?</p>
+<p><a class="inline" href="https://github.com/hassenhamdi/uno-s1-duel">Inspect the run and code <span aria-hidden="true">↗</span></a></p>
+</div>
+<aside class="read-width next"><p class="overline">Also in the journal</p><a href="../../journal/first-sound/">Measure the first sound <span aria-hidden="true">↗</span></a></aside></article>
+</main>
+<footer class="footer"><div class="shell"><span><b>Signal Studies</b><small>Hassen Hamdi · Tunisia</small></span><div><a href="https://github.com/hassenhamdi">GitHub ↗</a><a href="https://www.linkedin.com/in/hassenhamdi">LinkedIn ↗</a></div></div></footer>
+</body>
+</html>

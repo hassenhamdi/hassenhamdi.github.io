@@ -1,0 +1,7 @@
+scenario,phase,trial,speech_end_ms,reply_audio_ms,audible_delay_ms,false_start,interrupted,clipped_words,notes
+short question,cold,1,,,,,,,
+short question,warm,1,,,,,,,
+mid-turn pause,cold,1,,,,,,,
+mid-turn pause,warm,1,,,,,,,
+long turn,cold,1,,,,,,,
+long turn,warm,1,,,,,,,
