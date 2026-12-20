@@ -13,14 +13,46 @@
 <title>About · Hassen Hamdi</title>
 <link rel="canonical" href="https://hassenhamdi.github.io/about/">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css">
+<style>
+@layer first-paint{
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#f7f1e4;color:#1b291f;font:16px/1.58 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.22em}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(2.25rem,8vw,4.5rem)}
+:focus-visible{outline:3px solid #a3412e;outline-offset:4px}
+.mast :focus-visible,.hero :focus-visible,.page-intro :focus-visible,.article-head :focus-visible,.footer :focus-visible,.contact :focus-visible{outline-color:#f1ce80}
+.shell{width:min(76rem,calc(100% - 2rem));margin-inline:auto}
+.read-width,.article-art{width:min(45rem,calc(100% - 2rem));margin-inline:auto}
+.mast,.hero,.page-intro,.article-head,.footer,.contact{background:#111a15;color:#f7eed7}
+.mast .shell,.footer .shell{min-height:64px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
+.brand{display:inline-flex;gap:8px;align-items:center;text-decoration:none}
+.brand small{display:block}
+.mast nav{display:flex;flex-wrap:wrap;gap:0 14px}
+.mast nav a{padding-block:8px}
+.mast nav a[aria-current]{text-decoration:underline}
+.atlas figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:8px}
+.hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.hero-grid,.page-intro,.article-head,.section,.contact .shell{padding-block:24px}
+.family{padding-top:24px}
+.family-grid{display:grid;gap:12px}
+.family-card{padding:16px;background:#faf5e8;border:1px solid #c7c9b4}
+.family-studio{background:#1a261c;color:#f7eed7}
+.family-index,.family-links,.hero-links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.family-status{border:1px solid currentColor;padding:1px 6px}
+.skip{position:absolute;z-index:6;top:7px;left:7px;transform:translateY(-140%);padding:10px 14px;background:#f7f1e4;color:#1b291f}
+.skip:focus{transform:none}
+}
+</style>
+<link rel="stylesheet" href="../assets/site-c5ecdb2da4bf.css">
 <script defer src="../motion.js"></script>
 </head>
 <body class="about">
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="shell">
 <a class="brand" href="../"><img src="../assets/mark.svg" alt="" width="30" height="30"><span>Signal Studies<small>HASSEN HAMDI</small></span></a>
-<nav aria-label="Main navigation"><a href="../">Home</a><a href="../work/">Work</a><a href="../journal/">Journal</a><a href="../about/" aria-current="page">About</a></nav>
+<nav aria-label="Main navigation"><a href="../">Home</a> <a href="../work/">Work</a> <a href="../journal/">Journal</a> <a href="../about/" aria-current="page">About</a></nav>
 </div></header>
 <main id="main" tabindex="-1">
 <header class="page-intro"><div class="shell"><p class="overline"><span>03 /</span> About</p><h1>Hassen <i>Hamdi.</i></h1><p>Computer science graduate · Independent AI developer · Tunisia</p></div></header><section class="shell section bio"><p class="about-intro">I’m drawn to systems that must work under a concrete constraint: a limited device, a real-time conversation, or a decision that has to happen in one step.</p><div><p>I studied computer science at ISI Ariana and helped organize competitive programming workshops through GDSC ISI. I write tools for coding agents and publish the test setup for experiments on model decisions and transcription speed.</p><p>In speech, I’m especially interested in what happens between the time a person stops talking and the first sound they hear back.</p><p>I use Codex, OpenCode, and Antigravity CLI (<code>agy</code>) to build, review, and test code.</p><dl class="facts">
