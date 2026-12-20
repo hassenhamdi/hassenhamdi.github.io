@@ -169,3 +169,10 @@ dd{font-size:14px}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .atlas,.pill:hover,.project:hover img,.project:focus-within img,.note:hover img,.note:focus-within img{transform:none}
 }
+
+/* Keep private product notes visually distinct from linked public projects. */
+.private-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);align-items:center;gap:1.25rem 2rem;margin-block:2.2rem 0;padding:clamp(1.2rem,3vw,2rem);border:1px solid #a8ad93;border-inline-start:.25rem solid #687653;background:#e5e9d9;color:#172219;border-radius:.25rem}
+.private-project h3{font-size:clamp(1.7rem,3vw,2.65rem);line-height:1.1;margin:.3rem 0 0;overflow-wrap:anywhere}
+.private-project .overline{color:#43523d;margin:0}
+.private-project p:last-child{margin:0;max-width:55ch}
+@media(max-width:42rem){.private-project{grid-template-columns:1fr;gap:.75rem}}
