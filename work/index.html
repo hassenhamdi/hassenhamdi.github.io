@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#111a15">
-<meta name="description" content="Three public AI projects by Hassen Hamdi, with code and notes on what they test.">
+<meta name="description" content="NeuraWaves, Hassen Hamdi’s work on voice and captions, plus public experiments in motion, model decisions, and image compression.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Work · Signal Studies">
-<meta property="og:description" content="Three public AI projects by Hassen Hamdi, with code and notes on what they test.">
+<meta property="og:description" content="NeuraWaves, Hassen Hamdi’s work on voice and captions, plus public experiments in motion, model decisions, and image compression.">
 <meta property="og:url" content="https://hassenhamdi.github.io/work/">
 <title>Work · Signal Studies</title>
 <link rel="canonical" href="https://hassenhamdi.github.io/work/">
@@ -23,27 +23,46 @@
 <nav aria-label="Main navigation"><a href="../">Home</a><a href="../work/" aria-current="page">Work</a><a href="../journal/">Journal</a><a href="../about/">About</a></nav>
 </div></header>
 <main id="main" tabindex="-1">
-<header class="page-intro"><div class="shell"><p class="overline"><span>01 /</span> Project index</p><h1>What I’ve <i>built.</i></h1><p>NeuraWaves is the studio I’m building. My public work covers playable AI experiments, programmatic motion, compression, and speech inference.</p><div class="page-proof"><a class="pill" href="#neurawaves">Explore NeuraWaves <span aria-hidden="true">↓</span></a><p>Private project · In development</p></div></div></header><div class="shell"><aside class="private-project" id="neurawaves" aria-labelledby="neurawaves-title">
-  <div><p class="overline">Featured · Private project · In development</p><h2 id="neurawaves-title">NeuraWaves</h2></div>
-  <div class="private-copy">
-    <p>A generative audio studio for creating voice, transcribing speech, editing multilingual captions, and building real-time voice experiences.</p>
-    <ul class="private-capabilities" aria-label="Studio capabilities"><li>Premium text-to-speech</li><li>Speech-to-text</li><li>Multilingual caption editing</li><li>Real-time voice AI</li></ul>
-    <p>More audio creation and editing tools are planned. The implementation is private.</p>
-  </div>
-</aside></div><section class="shell section" aria-label="Public projects"><div class="project-grid"><article class="project">
-<div class="project-art"><img src="../assets/choices.svg" alt="" width="600" height="330" loading="lazy"></div>
-<div class="project-text"><p class="overline"><span>01 /</span> Decisions</p><h3>UNO S1 Duel</h3><p class="question">Can a small model make a good move without writing a reply?</p><p>A playable UNO experiment: the game engine enforces legal moves, while a 0.8B model ranks its choices. I built the harness to compare it with random and hand-written players.</p><div class="project-links"><a href="https://github.com/hassenhamdi/uno-s1-duel" aria-label="UNO S1 Duel source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="../journal/bounded-choices/">Read the UNO field note <span aria-hidden="true">→</span></a></div></div>
-</article><article class="project">
+<header class="page-intro"><div class="shell"><p class="overline"><span>01 /</span> Project index</p><h1>What I’ve <i>built.</i></h1><p>Voice and captions are my main work. I also build public experiments in motion, decision models, and image compression.</p><div class="page-proof"><a class="pill" href="#neurawaves">Explore NeuraWaves <span aria-hidden="true">↓</span></a><a class="inline" href="#projects">Browse public experiments <span aria-hidden="true">↓</span></a></div></div></header><section class="family shell" id="neurawaves" aria-labelledby="neurawaves-title">
+<header class="family-mast">
+  <div><p class="overline"><span>01 /</span> Featured work</p><h2 id="neurawaves-title">NeuraWaves<span>.</span></h2></div>
+  <p>A studio for working with voice, a renderer for captions, and experiments in local transcription and conversation.</p>
+</header>
+<div class="family-grid">
+  <article class="family-card family-studio">
+    <div class="family-index"><span>01 / Create</span><span class="family-status">Private · In development</span></div>
+    <h3>NeuraWaves Studio</h3>
+    <p>I’m building a workspace for premium text-to-speech, speech-to-text, multilingual caption editing, and real-time voice AI. More audio editing tools are planned.</p>
+  </article>
+  <article class="family-card family-caption">
+    <div class="family-index"><span>02 / Render</span><span class="family-status">Private · In development</span></div>
+    <h3>Neuraburn</h3>
+    <p>Renders timed, styled captions in multiple languages. In karaoke mode, each word is highlighted at its assigned time.</p>
+  </article>
+  <article class="family-card family-transcribe">
+    <div class="family-index"><span>03 / Transcribe</span><span class="family-status is-public">Public runtime</span></div>
+    <h3>Fast local transcription</h3>
+    <p>A local C++ runtime for Cohere Transcribe 2 Nano on CPU and CUDA. It matched the pinned reference text on all 28 clips in the published benchmark. That result does not measure timestamp accuracy.</p>
+    <div class="family-links"><a href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md">Read the benchmark <span aria-hidden="true">↗</span></a><a href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast">View source <span aria-hidden="true">↗</span></a></div>
+  </article>
+  <article class="family-card family-echo">
+    <div class="family-index"><span>04 / Converse</span><span class="family-status">Private · Prototype</span></div>
+    <h3>EchoChat</h3>
+    <p>A separate project for real-time voice conversations in multiple languages.</p>
+  </article>
+</div>
+</section><section class="shell section" id="projects" aria-labelledby="projects-title"><div class="section-head"><div><p class="overline"><span>02 /</span> Other work</p><h2 id="projects-title">Public <i>experiments.</i></h2></div></div><div class="project-grid"><article class="project">
 <div class="project-art"><img src="../assets/nodes.svg" alt="" width="600" height="330" loading="lazy"></div>
-<div class="project-text"><p class="overline"><span>02 /</span> Motion and audio</p><h3>Omni</h3><p class="question">What if a visual appeared on the word that introduces it?</p><p>An open-source toolkit for turning code into motion graphics, video, and audio. In a live voice lesson, visuals can land on spoken cues, and the recorded lesson can be rendered as a video.</p><div class="project-links"><a href="https://github.com/Neurawaves-dev/omni" aria-label="Omni source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/Neurawaves-dev/omni/tree/build/examples/gallery" aria-label="Omni scenes and examples">See examples <span aria-hidden="true">↗</span></a></div></div>
-</article><article class="project">
+<div class="project-text"><p class="overline"><span>01 /</span> Motion and audio</p><h3>Omni</h3><p class="question">What if a visual appeared on the word that introduces it?</p><p>A pre-alpha, open-source toolkit for making motion graphics, video, and audio in code. Its live lesson demo uses spoken cues to trigger visuals. The recorded lesson can be rendered as video.</p><div class="project-links"><a href="https://github.com/Neurawaves-dev/omni" aria-label="Omni source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/Neurawaves-dev/omni/tree/build/examples/gallery" aria-label="Omni scenes and examples">See examples <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project">
+<div class="project-art"><img src="../assets/choices.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="project-text"><p class="overline"><span>02 /</span> Decisions</p><h3>UNO S1 Duel</h3><p class="question">Can a small model make a good move without writing a reply?</p><p>The game engine decides which moves are legal; a 0.8B model ranks them. I built the test harness to compare the model with random and hand-written players.</p><div class="project-links"><a href="https://github.com/hassenhamdi/uno-s1-duel" aria-label="UNO S1 Duel source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="../journal/bounded-choices/">Read the UNO field note <span aria-hidden="true">→</span></a><a href="https://youtu.be/V2z4qdVKEok">Watch the UNO demo <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project">
 <div class="project-art"><img src="../assets/matrix.svg" alt="" width="600" height="330" loading="lazy"></div>
-<div class="project-text"><p class="overline"><span>03 /</span> Compression</p><h3>CALLIC</h3><p class="question">What if the compressor adapts to each image?</p><p>I reproduced the paper’s approach in PyTorch. This unofficial implementation includes a notebook, correctness checks, and an evaluation workflow.</p><div class="project-links"><a href="https://github.com/hassenhamdi/callic" aria-label="CALLIC source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a></div></div>
-</article><article class="project">
-<div class="project-art"><img src="../assets/latency.svg" alt="" width="600" height="330" loading="lazy"></div>
-<div class="project-text"><p class="overline"><span>04 /</span> Speech inference</p><h3>Local transcription runtime</h3><p class="question">Can a laptop transcribe faster without changing the words?</p><p>A native C++ runtime with CPU and CUDA paths. The published laptop benchmark checked that the decoded text matched the pinned reference transcripts on all 28 test clips. That is text agreement on this set, not a measure of timestamp accuracy.</p><div class="project-links"><a href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast" aria-label="Local transcription runtime source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md" aria-label="Local transcription runtime benchmark notes">Benchmark notes <span aria-hidden="true">↗</span></a></div></div>
-</article></div>
-<p class="after"><a class="inline" href="https://github.com/hassenhamdi?tab=repositories">Browse all repositories <span aria-hidden="true">↗</span></a></p></section>
+<div class="project-text"><p class="overline"><span>03 /</span> Compression</p><h3>CALLIC</h3><p class="question">What if the compressor adapts to each image?</p><p>An unofficial PyTorch reproduction of a lossless image compressor that adapts to each image. It includes a notebook, correctness checks, and evaluation scripts.</p><div class="project-links"><a href="https://github.com/hassenhamdi/callic" aria-label="CALLIC source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a></div></div>
+</article></div><p class="after"><a class="inline" href="https://github.com/hassenhamdi?tab=repositories">Browse all repositories <span aria-hidden="true">↗</span></a></p></section>
 </main>
 <footer class="footer"><div class="shell"><span><b>Signal Studies</b><small>Hassen Hamdi · Tunisia</small></span><div><a href="https://github.com/hassenhamdi">GitHub ↗</a><a href="https://www.linkedin.com/in/hassenhamdi">LinkedIn ↗</a></div></div></footer>
 </body>

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#111a15">
-<meta name="description" content="Hassen Hamdi’s portfolio and engineering journal: small decision models, speech latency, and AI on everyday hardware.">
+<meta name="description" content="Hassen Hamdi is building NeuraWaves for voice and captions. See the public transcription runtime and his other experiments.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hassen Hamdi · Signal Studies">
-<meta property="og:description" content="Hassen Hamdi’s portfolio and engineering journal: small decision models, speech latency, and AI on everyday hardware.">
+<meta property="og:description" content="Hassen Hamdi is building NeuraWaves for voice and captions. See the public transcription runtime and his other experiments.">
 <meta property="og:url" content="https://hassenhamdi.github.io/">
 <title>Hassen Hamdi · Signal Studies</title>
 <link rel="canonical" href="https://hassenhamdi.github.io/">
@@ -26,36 +26,55 @@
 <section class="hero" id="hero"><div class="shell hero-grid">
 <div class="hero-copy"><p class="overline"><b class="beacon" aria-hidden="true"></b> INDEPENDENT AI ENGINEERING · TUNISIA</p>
 <h1>Hassen <i>Hamdi<span>.</span></i></h1>
-<p class="hero-lede">Small models. Measurable decisions.</p>
-<p class="hero-sub">I’m building NeuraWaves, a private generative studio for voice and captions. I also share public experiments in motion, speech, and efficient AI.</p>
-<div class="hero-links"><a class="pill" href="#neurawaves">Explore NeuraWaves <span aria-hidden="true">↓</span></a><a class="inline" href="https://youtu.be/V2z4qdVKEok">Watch the UNO demo <span aria-hidden="true">↗</span></a></div>
+<p class="hero-lede">From voice to words on screen.</p>
+<p class="hero-sub">I’m building NeuraWaves for voice and captions. The studio is private and in development. The local transcription code is public.</p>
+<div class="hero-links"><a class="pill" href="#neurawaves">Explore NeuraWaves <span aria-hidden="true">↓</span></a><a class="inline" href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md">Read the transcription benchmark <span aria-hidden="true">↗</span></a></div>
 </div>
 <figure class="atlas" data-tilt><img src="./assets/atlas.svg" alt="Gold and green filaments wind into a three-lobed loop against a dark instrument grid." width="700" height="510" fetchpriority="high"><i aria-hidden="true"></i><figcaption><b>FIG. 01 / PHASE PORTRAIT</b><span>Procedural illustration</span></figcaption></figure>
-</div><div class="shell hero-foot"><span>FIELD NOTES ON AI SYSTEMS</span><a href="#projects">Scroll to studies <span aria-hidden="true">↓</span></a><span>VOL. 02</span></div></section>
-<div class="shell"><aside class="private-project" id="neurawaves" aria-labelledby="neurawaves-title">
-  <div><p class="overline">Featured · Private project · In development</p><h2 id="neurawaves-title">NeuraWaves</h2></div>
-  <div class="private-copy">
-    <p>A generative audio studio for creating voice, transcribing speech, editing multilingual captions, and building real-time voice experiences.</p>
-    <ul class="private-capabilities" aria-label="Studio capabilities"><li>Premium text-to-speech</li><li>Speech-to-text</li><li>Multilingual caption editing</li><li>Real-time voice AI</li></ul>
-    <p>More audio creation and editing tools are planned. The implementation is private.</p>
-  </div>
-</aside></div>
-<section class="shell section" id="projects"><div class="section-head"><div><p class="overline"><span>01 /</span> Projects</p><h2>Public <i>work.</i></h2></div><a class="inline" href="./work/">Project index <span aria-hidden="true">↗</span></a></div>
-<div class="project-grid"><article class="project">
-<div class="project-art"><img src="./assets/choices.svg" alt="" width="600" height="330" loading="lazy"></div>
-<div class="project-text"><p class="overline"><span>01 /</span> Decisions</p><h3>UNO S1 Duel</h3><p class="question">Can a small model make a good move without writing a reply?</p><p>A playable UNO experiment: the game engine enforces legal moves, while a 0.8B model ranks its choices. I built the harness to compare it with random and hand-written players.</p><div class="project-links"><a href="https://github.com/hassenhamdi/uno-s1-duel" aria-label="UNO S1 Duel source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="./journal/bounded-choices/">Read the UNO field note <span aria-hidden="true">→</span></a></div></div>
-</article><article class="project">
-<div class="project-art"><img src="./assets/nodes.svg" alt="" width="600" height="330" loading="lazy"></div>
-<div class="project-text"><p class="overline"><span>02 /</span> Motion and audio</p><h3>Omni</h3><p class="question">What if a visual appeared on the word that introduces it?</p><p>An open-source toolkit for turning code into motion graphics, video, and audio. In a live voice lesson, visuals can land on spoken cues, and the recorded lesson can be rendered as a video.</p><div class="project-links"><a href="https://github.com/Neurawaves-dev/omni" aria-label="Omni source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/Neurawaves-dev/omni/tree/build/examples/gallery" aria-label="Omni scenes and examples">See examples <span aria-hidden="true">↗</span></a></div></div>
-</article><article class="project">
-<div class="project-art"><img src="./assets/matrix.svg" alt="" width="600" height="330" loading="lazy"></div>
-<div class="project-text"><p class="overline"><span>03 /</span> Compression</p><h3>CALLIC</h3><p class="question">What if the compressor adapts to each image?</p><p>I reproduced the paper’s approach in PyTorch. This unofficial implementation includes a notebook, correctness checks, and an evaluation workflow.</p><div class="project-links"><a href="https://github.com/hassenhamdi/callic" aria-label="CALLIC source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a></div></div>
-</article><article class="project">
-<div class="project-art"><img src="./assets/latency.svg" alt="" width="600" height="330" loading="lazy"></div>
-<div class="project-text"><p class="overline"><span>04 /</span> Speech inference</p><h3>Local transcription runtime</h3><p class="question">Can a laptop transcribe faster without changing the words?</p><p>A native C++ runtime with CPU and CUDA paths. The published laptop benchmark checked that the decoded text matched the pinned reference transcripts on all 28 test clips. That is text agreement on this set, not a measure of timestamp accuracy.</p><div class="project-links"><a href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast" aria-label="Local transcription runtime source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md" aria-label="Local transcription runtime benchmark notes">Benchmark notes <span aria-hidden="true">↗</span></a></div></div>
-</article></div>
+</div><div class="shell hero-foot"><span>FIELD NOTES ON AI SYSTEMS</span><a href="#projects">Browse public experiments <span aria-hidden="true">↓</span></a><span>VOL. 02</span></div></section>
+<section class="family shell" id="neurawaves" aria-labelledby="neurawaves-title">
+<header class="family-mast">
+  <div><p class="overline"><span>01 /</span> Featured work</p><h2 id="neurawaves-title">NeuraWaves<span>.</span></h2></div>
+  <p>A studio for working with voice, a renderer for captions, and experiments in local transcription and conversation.</p>
+</header>
+<div class="family-grid">
+  <article class="family-card family-studio">
+    <div class="family-index"><span>01 / Create</span><span class="family-status">Private · In development</span></div>
+    <h3>NeuraWaves Studio</h3>
+    <p>I’m building a workspace for premium text-to-speech, speech-to-text, multilingual caption editing, and real-time voice AI. More audio editing tools are planned.</p>
+  </article>
+  <article class="family-card family-caption">
+    <div class="family-index"><span>02 / Render</span><span class="family-status">Private · In development</span></div>
+    <h3>Neuraburn</h3>
+    <p>Renders timed, styled captions in multiple languages. In karaoke mode, each word is highlighted at its assigned time.</p>
+  </article>
+  <article class="family-card family-transcribe">
+    <div class="family-index"><span>03 / Transcribe</span><span class="family-status is-public">Public runtime</span></div>
+    <h3>Fast local transcription</h3>
+    <p>A local C++ runtime for Cohere Transcribe 2 Nano on CPU and CUDA. It matched the pinned reference text on all 28 clips in the published benchmark. That result does not measure timestamp accuracy.</p>
+    <div class="family-links"><a href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md">Read the benchmark <span aria-hidden="true">↗</span></a><a href="https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast">View source <span aria-hidden="true">↗</span></a></div>
+  </article>
+  <article class="family-card family-echo">
+    <div class="family-index"><span>04 / Converse</span><span class="family-status">Private · Prototype</span></div>
+    <h3>EchoChat</h3>
+    <p>A separate project for real-time voice conversations in multiple languages.</p>
+  </article>
+</div>
 </section>
-<section class="journal-band" id="journal"><div class="shell section"><div class="section-head"><div><p class="overline"><span>02 /</span> Personal blog</p><h2>Field <i>notes.</i></h2></div><a class="inline" href="./journal/">Journal archive <span aria-hidden="true">↗</span></a></div>
+<section class="shell section" id="projects"><div class="section-head"><div><p class="overline"><span>02 /</span> Other work</p><h2>Public <i>experiments.</i></h2></div><a class="inline" href="./work/">Project index <span aria-hidden="true">↗</span></a></div>
+<div class="project-grid"><article class="project">
+<div class="project-art"><img src="./assets/nodes.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="project-text"><p class="overline"><span>01 /</span> Motion and audio</p><h3>Omni</h3><p class="question">What if a visual appeared on the word that introduces it?</p><p>A pre-alpha, open-source toolkit for making motion graphics, video, and audio in code. Its live lesson demo uses spoken cues to trigger visuals. The recorded lesson can be rendered as video.</p><div class="project-links"><a href="https://github.com/Neurawaves-dev/omni" aria-label="Omni source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/Neurawaves-dev/omni/tree/build/examples/gallery" aria-label="Omni scenes and examples">See examples <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project">
+<div class="project-art"><img src="./assets/choices.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="project-text"><p class="overline"><span>02 /</span> Decisions</p><h3>UNO S1 Duel</h3><p class="question">Can a small model make a good move without writing a reply?</p><p>The game engine decides which moves are legal; a 0.8B model ranks them. I built the test harness to compare the model with random and hand-written players.</p><div class="project-links"><a href="https://github.com/hassenhamdi/uno-s1-duel" aria-label="UNO S1 Duel source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a><a href="./journal/bounded-choices/">Read the UNO field note <span aria-hidden="true">→</span></a><a href="https://youtu.be/V2z4qdVKEok">Watch the UNO demo <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project">
+<div class="project-art"><img src="./assets/matrix.svg" alt="" width="600" height="330" loading="lazy"></div>
+<div class="project-text"><p class="overline"><span>03 /</span> Compression</p><h3>CALLIC</h3><p class="question">What if the compressor adapts to each image?</p><p>An unofficial PyTorch reproduction of a lossless image compressor that adapts to each image. It includes a notebook, correctness checks, and evaluation scripts.</p><div class="project-links"><a href="https://github.com/hassenhamdi/callic" aria-label="CALLIC source on GitHub">Source on GitHub <span aria-hidden="true">↗</span></a></div></div>
+</article></div></section>
+<section class="journal-band" id="journal"><div class="shell section"><div class="section-head"><div><p class="overline"><span>03 /</span> Personal blog</p><h2>Field <i>notes.</i></h2></div><a class="inline" href="./journal/">Journal archive <span aria-hidden="true">↗</span></a></div>
 <div class="notes"><article class="note">
 <div class="note-art"><img src="./assets/choices.svg" alt="" width="600" height="330" loading="lazy"></div>
 <div class="note-copy"><p class="overline"><span>NOTE 01</span> · Small models · 4 min read</p><h3><a href="./journal/bounded-choices/">Let the game own the rules <span aria-hidden="true">↗</span></a></h3><p>What a UNO experiment taught me about where to put the model, and how to tell if it helped.</p></div>
@@ -63,13 +82,13 @@
 <div class="note-art"><img src="./assets/latency.svg" alt="" width="600" height="330" loading="lazy"></div>
 <div class="note-copy"><p class="overline"><span>NOTE 02</span> · Real-time speech · 3 min read</p><h3><a href="./journal/first-sound/">Measure the first sound <span aria-hidden="true">↗</span></a></h3><p>A practical test plan for a voice interface that transcribes, thinks, and speaks.</p></div>
 </article></div></div></section>
-<section class="shell section about-summary" id="about"><div class="section-head"><div><p class="overline"><span>03 /</span> About</p><h2>Behind the <i>work.</i></h2></div><a class="inline" href="./about/">More about me <span aria-hidden="true">↗</span></a></div><p class="about-intro">I’m a computer science graduate from ISI Ariana. I’m interested in what a model can do when time, memory, and compute are part of the problem.</p><dl class="facts">
+<section class="shell section about-summary" id="about"><div class="section-head"><div><p class="overline"><span>04 /</span> About</p><h2>Behind the <i>work.</i></h2></div><a class="inline" href="./about/">More about me <span aria-hidden="true">↗</span></a></div><p class="about-intro">I’m a computer science graduate from ISI Ariana. I’m interested in what a model can do when time, memory, and compute are part of the problem.</p><dl class="facts">
 <div id="skills"><dt>Toolkit</dt><dd>Python, PyTorch, Linux</dd></div>
 <div id="leadership"><dt>Community</dt><dd>Former competitive programming lead, GDSC ISI</dd></div>
 <div id="languages"><dt>Languages</dt><dd>Arabic, English, French</dd></div>
 <div id="certifications"><dt>Training</dt><dd><a href="https://www.credly.com/badges/5f83553d-f26a-4d11-9a45-36f097a1b1ef/">AWS Certified AI Practitioner</a> · <a href="https://www.datacamp.com/certificate/DS0028797106033">DataCamp data science certificate</a></dd></div>
 <div id="soft-skills"><dt>Collaboration</dt><dd>Organizing student programming workshops</dd></div>
-</dl></section><section id="contact" class="contact"><div class="shell"><div><p class="overline"><span>04 /</span> Contact</p><h2>Have a test <i>worth running?</i></h2><p>I’m interested in efficient inference, speech systems, and practical evaluations.</p></div><a class="pill light" href="https://www.linkedin.com/in/hassenhamdi">Connect on LinkedIn <span aria-hidden="true">↗</span></a></div></section>
+</dl></section><section id="contact" class="contact"><div class="shell"><div><p class="overline"><span>05 /</span> Contact</p><h2>Have a test <i>worth running?</i></h2><p>I’m interested in efficient inference, speech systems, and practical evaluations.</p></div><a class="pill light" href="https://www.linkedin.com/in/hassenhamdi">Connect on LinkedIn <span aria-hidden="true">↗</span></a></div></section>
 </main>
 <footer class="footer"><div class="shell"><span><b>Signal Studies</b><small>Hassen Hamdi · Tunisia</small></span><div><a href="https://github.com/hassenhamdi">GitHub ↗</a><a href="https://www.linkedin.com/in/hassenhamdi">LinkedIn ↗</a></div></div></footer>
 </body>
